@@ -1,20 +1,18 @@
-<div
+---
+---
+
+<button
   id="theme-toggle"
-  class="cursor-pointer select-none p-1 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500"
-  aria-label="Toggle theme"
+  type="button"
+  class="cursor-pointer select-none rounded p-1
+         focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2
+         focus-visible:outline-purple-500"
+  aria-label="Toggle color theme"
+  aria-pressed="false"
 >
-  <svg viewBox="0 0 24 24" class="w-5 h-5 transition-transform duration-300">
-    <!-- left half -->
-    <path
-      d="M12 2a10 10 0 0 0 0 20z"
-      class="fill-white dark:fill-black"
-    />
-    <!-- right half -->
-    <path
-      d="M12 2a10 10 0 0 1 0 20z"
-      class="fill-black dark:fill-white"
-    />
-    <!-- outline -->
+  <svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true">
+    <path d="M12 2a10 10 0 0 0 0 20z" class="fill-white dark:fill-black" />
+    <path d="M12 2a10 10 0 0 1 0 20z" class="fill-black dark:fill-white" />
     <circle
       cx="12"
       cy="12"
@@ -24,24 +22,24 @@
       stroke-width="1"
     />
   </svg>
-</div>
+</button>
 
 <script is:inline>
-const toggle = document.getElementById('theme-toggle');
-const root = document.documentElement;
+  (() => {
+    const toggle = document.getElementById('theme-toggle');
+    if (!toggle) return;
 
-// Track manual toggle in memory
-let isDark = false;
+    const sync = () => {
+      const isDark = document.documentElement.classList.contains('dark');
+      toggle.setAttribute('aria-pressed', String(isDark));
+    };
 
-// Optional: system preference
-const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-isDark = prefersDark;
+    sync();
 
-// Apply initial theme
-root.classList.toggle('dark', isDark);
-
-toggle?.addEventListener('click', () => {
-  isDark = !isDark;
-  root.classList.toggle('dark', isDark);
-});
+    toggle.addEventListener('click', () => {
+      const isDarkNow = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDarkNow ? 'dark' : 'light');
+      sync();
+    });
+  })();
 </script>

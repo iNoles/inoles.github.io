@@ -2,13 +2,13 @@
 import Section from './Section.astro';
 import WebsiteCard from './WebsiteCard.astro';
 import { t } from '../utils/i18n.ts';
-import type { Entry } from '../types/entry.ts';
+import type { Website } from '../types/website.ts';
 
-const websites = t('websites.items') as Entry[];
+const websites = t('websites.items') as Website[];
 ---
 
 <Section id="live-sites" title={t('websites.title')}>
-  <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
     {websites.map((site) => (
       <WebsiteCard {...site} />
     ))}

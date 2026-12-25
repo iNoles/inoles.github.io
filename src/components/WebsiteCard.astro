@@ -12,26 +12,28 @@ const {
 } = Astro.props as Website;
 ---
 
-<article class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-md
-                transition hover:shadow-xl dark:border-gray-700 dark:bg-gray-800">
-  <h3 class="p-4 text-xl font-bold text-gray-800 dark:text-gray-100">
-    {title}
-  </h3>
-
+<article
+  class="flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-md
+         dark:border-gray-700 dark:bg-gray-800"
+>
   {thumbnail && (
     <Image
       src={thumbnail}
-      alt={`Screenshot of ${title}`}
+      alt={`Preview of ${title}`}
       width={800}
       height={450}
       widths={[400, 800, 1200]}
       sizes="(max-width: 768px) 100vw, 400px"
-      class="aspect-video h-48 w-full object-cover"
+      class="aspect-video w-full object-cover"
       loading="lazy"
     />
   )}
 
   <div class="flex flex-1 flex-col p-4">
+    <h3 class="mb-2 text-xl font-bold text-gray-800 dark:text-gray-100">
+      {title}
+    </h3>
+
     <p class="mb-3 flex-1 text-sm text-gray-700 dark:text-gray-300">
       {description}
     </p>
@@ -39,8 +41,10 @@ const {
     {tech.length > 0 && (
       <ul class="mb-4 flex flex-wrap gap-2">
         {tech.map((tag) => (
-          <li class="rounded bg-gray-100 px-2 py-1 text-xs text-gray-800
-                     dark:bg-gray-700 dark:text-gray-200">
+          <li
+            class="rounded-full bg-gray-100 px-3 py-1 text-sm font-medium
+                   text-gray-800 dark:bg-gray-700 dark:text-gray-200"
+          >
             {tag}
           </li>
         ))}
@@ -53,9 +57,11 @@ const {
           href={url}
           target="_blank"
           rel="noopener noreferrer"
-          class="flex-1 rounded-xl bg-violet-500 px-6 py-3 text-center font-semibold
-                 !text-white shadow-md shadow-violet-600/30 transition-colors duration-150
-                 hover:bg-violet-700"
+          class="flex-1 rounded-lg bg-purple-500 px-6 py-3 text-center font-semibold
+                 text-white shadow-md shadow-purple-600/30 transition-colors duration-150
+                 hover:bg-purple-700
+                 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2
+                 focus-visible:outline-purple-500"
         >
           Live Demo
           <span class="sr-only"> for {title} (opens in a new tab)</span>
@@ -67,10 +73,11 @@ const {
           href={repo}
           target="_blank"
           rel="noopener noreferrer"
-          class="flex-1 rounded-xl border border-teal-600 px-6 py-3 text-center font-semibold
-                 text-teal-700 shadow-md shadow-teal-600/30 transition-colors duration-150
-                 hover:bg-gray-100 dark:border-teal-400 dark:text-teal-300
-                 dark:hover:bg-gray-600"
+          class="flex-1 rounded-lg border border-gray-300 px-6 py-3 text-center font-semibold
+                 text-gray-700 transition-colors duration-150 hover:bg-gray-100
+                 dark:border-gray-600 dark:text-gray-200 dark:hover:bg-gray-600
+                 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2
+                 focus-visible:outline-purple-500"
         >
           GitHub
           <span class="sr-only"> repository for {title} (opens in a new tab)</span>

@@ -15,7 +15,8 @@
   },
   "about": {
     "title": "About Me",
-    "description": "I build applications across web, mobile, and backend platforms, with a focus on clear architecture and code that stays maintainable as systems grow.\n\nI care about software that performs consistently in real conditions, not just on the demo page."
+    "description": "I build applications across web, mobile, and backend platforms, with a focus on clear architecture and code that stays maintainable as systems grow.\n\nI care about software that performs consistently in real conditions, not just on the demo page.",
+    "stack": "C#, .NET, ASP.NET Core, Kotlin, Swift, TypeScript, JavaScript, React, Vue, Astro, Tailwind CSS, SQL"
   },
   "educations": {
     "title": "Education",
@@ -64,14 +65,16 @@
     "title": "Certifications",
     "name": "Foundational C# with Microsoft",
     "date": "December 2024",
-    "description": "Freecodecamp"
+    "description": "Verified certification covering C# fundamentals, object-oriented programming, and .NET basics.",
+    "link": "https://www.freecodecamp.org/certification/",
+    "tags": ["C#", ".NET"]
   },
   "skills": {
     "title": "Skills",
     "sections": [
       {
-        "title": "Programming Languages",
-        "description": "Fluent across systems, backend, mobile, and modern application development",
+        "title": "Languages",
+        "description": "Systems, backend, mobile, and modern application development",
         "skills": [
           "C++",
           "C",
@@ -87,64 +90,51 @@
       },
       {
         "title": "Backend & Systems",
-        "description": "Designing reliable, scalable, and high-performance backend systems across multiple platforms",
+        "description": "Reliable, scalable backend systems across platforms",
         "skills": [
           ".NET Core",
           "ASP.NET Core",
           "RESTful APIs",
           ".NET MAUI",
           "Kotlin Multiplatform",
-          "Flutter"
+          "GraphQL"
         ]
       },
       {
         "title": "Frontend",
-        "description": "Building responsive, modern interfaces with strong attention to UX and performance",
+        "description": "Responsive, modern interfaces with attention to UX and performance",
         "skills": [
-          "Vue",
-          "Astro",
-          "Svelte",
           "React",
+          "Vue",
+          "Svelte",
           "Angular",
+          "Astro",
+          "Flutter",
           "Tailwind CSS",
           "Jetpack Compose",
-          "SwiftUI",
-          "UIKit"
+          "SwiftUI"
         ]
       },
       {
         "title": "Databases",
-        "description": "Modeling, optimizing, and maintaining relational data systems for production workloads",
-        "skills": [
-          "SQL",
-          "SQLite",
-          "MS SQL Server",
-          "MySQL",
-          "PostgreSQL"
-        ]
+        "description": "Modeling and optimizing relational data for production workloads",
+        "skills": ["SQL", "SQLite", "MS SQL Server", "MySQL", "PostgreSQL"]
       },
       {
         "title": "Testing",
-        "description": "Ensuring reliability and correctness through automated, CI-ready test suites",
-        "skills": [
-          "xUnit",
-          "JUnit",
-          "Playwright"
-        ]
+        "description": "Automated, CI-ready test suites",
+        "skills": ["xUnit", "JUnit"]
       },
       {
         "title": "DevOps & Tools",
-        "description": "Automating builds, deployments, and developer workflows for smooth delivery",
+        "description": "Builds, deployments, and developer workflows",
         "skills": [
           "Git",
           "CI / CD (GitHub Actions)",
           "Android",
           "iOS",
           "Gradle",
-          "GraphQL",
-          "Node.js",
           "Bash",
-          "SSH",
           "Linux"
         ]
       }
@@ -159,7 +149,13 @@
         "url": "https://inoles.github.io/TaskForgeAppBlazor/",
         "repo": "https://github.com/iNoles/TaskForgeAppBlazor",
         "thumbnail": "https://raw.githubusercontent.com/iNoles/TaskForgeAppBlazor/refs/heads/main/taskforge.png",
-        "tech": ["C#", "Blazor WebAssembly", "ASP.NET Core", "Bootstrap", "JavaScript"]
+        "tech": [
+          "C#",
+          "Blazor WebAssembly",
+          "ASP.NET Core",
+          "Bootstrap",
+          "JavaScript"
+        ]
       },
       {
         "title": "Thrill Track",
@@ -175,7 +171,13 @@
         "url": "https://spacexlaunch.tryasp.net/",
         "repo": "https://github.com/iNoles/spacex-launch-tracker",
         "thumbnail": "https://raw.githubusercontent.com/iNoles/spacex-launch-tracker/refs/heads/main/spacex.png",
-        "tech": ["C#", "Blazor Server", "ASP.NET Core", "Public APIs", "Tailwind CSS"]
+        "tech": [
+          "C#",
+          "Blazor Server",
+          "ASP.NET Core",
+          "Public APIs",
+          "Tailwind CSS"
+        ]
       },
       {
         "title": "LivePulse Dashboard",
@@ -221,38 +223,71 @@
       {
         "title": "CoinCanvas",
         "description": "A Compose Multiplatform crypto dashboard with a custom expressive design system, real‑time market data, and full support for Android, iOS, Web, and Desktop.",
-        "tech": ["Kotlin", "Compose Multiplatform", "Coroutines", "Ktor", "Material 3 Expressive"],
+        "tech": [
+          "Kotlin",
+          "Compose Multiplatform",
+          "Coroutines",
+          "Ktor",
+          "Material 3 Expressive"
+        ],
         "repo": "https://github.com/iNoles/CoinCanvas"
       },
       {
         "title": "HackerNews",
         "description": "A cross‑platform HN client using async LINQ over IAsyncEnumerable to stream Firebase updates via MVVM.",
-        "tech": [".NET MAUI", "C#", "Firebase Realtime Database", "CommunityToolkit.Mvvm"],
+        "tech": [
+          ".NET MAUI",
+          "C#",
+          "Firebase Realtime Database",
+          "CommunityToolkit.Mvvm"
+        ],
         "repo": "https://github.com/iNoles/HackerNews"
       },
       {
         "title": "SpringTasker",
         "description": "A REST API with JWT auth, role‑based access, and a clean, layered service architecture.",
-        "tech": ["Java", "Spring Boot", "Spring Data JPA", "JWT", "H2 Database"],
+        "tech": [
+          "Java",
+          "Spring Boot",
+          "Spring Data JPA",
+          "JWT",
+          "H2 Database"
+        ],
         "repo": "https://github.com/iNoles/SpringTasker"
       },
       {
         "title": "ShopShowcase",
         "description": "A storefront browser powered by typed GraphQL, efficient caching, and a modular MAUI MVVM setup.",
-        "tech": [".NET MAUI", "C#", "GraphQL", "Shopify Storefront API", "MVVM"],
+        "tech": [
+          ".NET MAUI",
+          "C#",
+          "GraphQL",
+          "Shopify Storefront API",
+          "MVVM"
+        ],
         "repo": "https://github.com/iNoles/ShopShowcase"
       },
       {
         "title": "BookTracker",
         "description": "A full‑stack book manager with secure auth, structured CRUD flows, and a modern Vue 3 UI.",
-        "tech": ["ASP.NET Core", "C#", "Entity Framework", "SQLite", "Vue 3", "TypeScript", "Tailwind CSS", "xUnit"],
+        "tech": [
+          "ASP.NET Core",
+          "C#",
+          "Entity Framework",
+          "SQLite",
+          "Vue 3",
+          "TypeScript",
+          "Tailwind CSS",
+          "xUnit"
+        ],
         "repo": "https://github.com/iNoles/BookTracker"
       },
       {
         "title": "Lifeguard Times (Google Play)",
         "description": "A Jetpack Compose app that surfaces trending lifeguard stories with an offline‑ready reading experience and a simple way to share your own.",
         "tech": ["Kotlin", "Jetpack Compose", "Room", "Firebase"],
-        "repo": "https://play.google.com/store/apps/details?id=com.elifeguard.lifeguardtimes"
+        "repo": "",
+        "live": "https://play.google.com/store/apps/details?id=com.elifeguard.lifeguardtimes"
       }
     ]
   },
@@ -261,9 +296,16 @@
     "history": [
       {
         "title": "Fencl Web Design",
+        "subtitle": "Full-Stack Software Developer",
         "date": "January 2026 - March 2026",
-        "description": "Full-Stack Software Developer",
         "link": "https://enlighteningall.com",
+        "tags": [
+          "PHP",
+          "MySQL",
+          "Bootstrap",
+          "JavaScript",
+          "AI-assisted development"
+        ],
         "bullets": [
           "Optimized 5+ client web apps, improving load times 25% and UI responsiveness with Bootstrap",
           "Resolved 15+ production issues, cutting client-reported bugs by 30% and raising uptime to 99.9%",
@@ -273,9 +315,10 @@
       },
       {
         "title": "eLifeguard, Inc.",
+        "subtitle": "Software Developer",
         "date": "March 2016 - January 2026",
-        "description": "Software Developer",
         "link": "https://elifeguard.com",
+        "tags": ["Kotlin", "Swift", "Python", "REST APIs", "GitHub Actions"],
         "bullets": [
           "Built and maintained Android and iOS apps with Kotlin Coroutines, Flow, and Swift Combine, including offline-first storage (Room, SQLite, Core Data)",
           "Integrated REST APIs, third-party SDKs, analytics, and push notifications, plus Python ETL pipelines and Magento/WordPress backend integrations",
@@ -284,9 +327,10 @@
       },
       {
         "title": "IRI, The CoSort Company",
+        "subtitle": "QA Engineer Intern",
         "date": "July 2015 – October 2015",
-        "description": "QA Engineer Intern",
         "link": "https://www.iri.com",
+        "tags": ["Shell", "JCL", "Batch Testing"],
         "bullets": [
           "Automated regression data validation using Shell scripts and executed JCL workflows for batch tests",
           "Verified custom implementations against SORT logic and resolved discrepancies with engineering"
@@ -294,9 +338,10 @@
       },
       {
         "title": "Brevard County Public Schools",
+        "subtitle": "Volunteer IT Support Intern",
         "date": "August 2022 – October 2022",
-        "description": "Volunteer IT Support Intern",
         "link": "https://www.brevardschools.org",
+        "tags": ["Windows", "Networking", "Hardware"],
         "bullets": [
           "Assisted staff and students with hardware/software troubleshooting at one school campus",
           "Loaded Windows OS images from the network onto 50+ laptops, ensuring consistency and functionality",
@@ -305,8 +350,9 @@
       },
       {
         "title": "The Computer Repair Zone",
+        "subtitle": "Volunteer Computer Repair Technician",
         "date": "March 2013 – May 2013",
-        "description": "Volunteer Computer Repair Technician",
+        "tags": ["Hardware", "OS Installation", "Troubleshooting"],
         "bullets": [
           "Performed hardware diagnostics, repairs, and OS installations on PCs",
           "Assisted customers with troubleshooting and basic technical support"
@@ -314,8 +360,9 @@
       },
       {
         "title": "Melbourne Terrace Rehabilitation Center",
+        "subtitle": "Dietary Aide",
         "date": "September 2026 – Present",
-        "description": "Dietary Aide",
+        "tags": [],
         "bullets": [
           "Support patient care and dietary operations in a rehabilitation facility"
         ]

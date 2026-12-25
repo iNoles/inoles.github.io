@@ -2,17 +2,26 @@
 import Section from './Section.astro';
 import { t } from '../utils/i18n.ts';
 
-// If description has multiple paragraphs, keep them structured
 const paragraphs = t('about.description').split('\n\n');
+const [lead, ...rest] = paragraphs;
+const stack = t('about.stack').split(',');   // e.g. "C#, .NET, Kotlin, Swift, TypeScript, React, Vue, Astro"
 ---
 
 <Section id="about" title={t('about.title')}>
-  <div
-    class="rounded-2xl border border-gray-200 bg-white p-6 shadow-md transition
-           hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-  >
+  <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-md
+              dark:border-gray-700 dark:bg-gray-800">
     <div class="space-y-3 text-gray-700 dark:text-gray-300">
-      {paragraphs.map(p => <p>{p}</p>)}
+      {lead && <p class="text-lg text-gray-800 dark:text-gray-200">{lead}</p>}
+      {rest.map(p => <p>{p}</p>)}
     </div>
+
+    <ul class="mt-4 flex flex-wrap gap-2" aria-label="Primary tech stack">
+      {stack.map((item) => (
+        <li class="inline-block rounded-full bg-gray-100 px-3 py-1 text-sm font-medium
+                   text-gray-800 dark:bg-gray-700 dark:text-gray-200">
+          {item.trim()}
+        </li>
+      ))}
+    </ul>
   </div>
 </Section>

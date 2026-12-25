@@ -1,11 +1,5 @@
 ---
-interface Project {
-  title: string;
-  description: string;
-  tech?: string[];
-  repo?: string;
-  date?: string;
-}
+import type { Project } from '../types/project.ts';
 
 interface Props {
   projects: Project[];
@@ -14,56 +8,74 @@ interface Props {
 const { projects } = Astro.props;
 
 const linkClass =
-  "hover:underline hover:text-black dark:hover:text-blue-400";
+  'hover:underline hover:text-black dark:hover:text-purple-400 ' +
+  'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ' +
+  'focus-visible:outline-purple-500';
 ---
 
 <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
-  {projects.map((project) => (
-    <div class="mb-6 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-md p-6 transition hover:shadow-lg">
-
-      {project.repo ? (
-        <h3 class="font-semibold text-gray-900 dark:text-white pb-1">
-          <a
-            href={project.repo}
-            target="_blank"
-            class={linkClass}
-            aria-label={`${project.title} (opens in a new tab)`}
-          >
-            {project.title}
-          </a>
-        </h3>
-      ) : (
-        <h3 class="font-semibold text-gray-900 dark:text-white pb-1">
-          {project.title}
-        </h3>
-      )}
-
-      {project.date && (
-        <time
-          class="italic text-gray-600 dark:text-gray-300 pb-1 block"
-          datetime={project.date}
-        >
-          {project.date}
-        </time>
-      )}
-
-      <p class="text-md text-gray-600 dark:text-gray-200 font-light mb-4">
-        {project.description}
-      </p>
-
-      {project.tech && project.tech.length > 0 && (
-        <div class="flex flex-wrap gap-2 mt-2">
-          {project.tech.map((item) => (
-            <span
-              class="inline-block bg-gray-100 text-gray-800 text-sm font-medium px-3 py-1 rounded-full
-                     dark:bg-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors"
+  {projects.map((project) => {
+    const primaryHref = project.repo || project.live;
+    return (
+      <article
+        class="relative flex flex-col gap-3 rounded-2xl border border-gray-200 bg-white p-6
+               shadow-md transition-shadow hover:shadow-lg
+               dark:border-gray-700 dark:bg-gray-800"
+      >
+        <h3 class="font-semibold text-gray-900 dark:text-white">
+          {primaryHref ? (
+            <a
+              href={primaryHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              class={`${linkClass} after:absolute after:inset-0`}
             >
-              {item}
-            </span>
-          ))}
-        </div>
-      )}
+              {project.title}
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          ) : (
+            project.title
+          )}
+        </h3>
 
-    </div>
-  ))}
+        {project.date && (
+          <time class="block text-sm italic text-gray-600 dark:text-gray-300" datetime={project.date}>
+            {project.date}
+          </time>
+        )}
+
+        <p class="text-base font-light text-gray-600 dark:text-gray-200">
+          {project.description}
+        </p>
+
+        {project.tech && project.tech.length > 0 && (
+          <ul class="flex flex-wrap gap-2">
+            {project.tech.map((item) => (
+              <li
+                class="inline-block rounded-full bg-gray-100 px-3 py-1 text-sm font-medium
+                       text-gray-800 dark:bg-gray-700 dark:text-gray-200"
+              >
+                {item}
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {(project.repo || project.live) && (
+          <div class="mt-auto flex gap-4 pt-2 text-sm">
+            {project.repo && (
+              <a href={project.repo} target="_blank" rel="noopener noreferrer" class={`${linkClass} relative z-10`}>
+                Code
+              </a>
+            )}
+            {project.live && (
+              <a href={project.live} target="_blank" rel="noopener noreferrer" class={`${linkClass} relative z-10`}>
+                Live
+              </a>
+            )}
+          </div>
+        )}
+      </article>
+    );
+  })}
 </div>

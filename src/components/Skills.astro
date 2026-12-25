@@ -2,8 +2,11 @@
 import Section from './Section.astro';
 import SkillsItem from './SkillsItem.astro';
 import { t } from '../utils/i18n.ts';
+import type { SkillCategory } from '../types/skill.ts';
+
+const sections = t('skills.sections') as SkillCategory[];
 ---
 
-<Section title={t('skills.title')}>
-  <SkillsItem sections={t('skills.sections')} />
+<Section id="skills" title={t('skills.title')}>
+  <SkillsItem sections={sections} />
 </Section>
