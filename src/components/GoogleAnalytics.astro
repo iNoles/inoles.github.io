@@ -1,10 +1,7 @@
 ---
-type Props = { measurementId: string }
-const props = Astro.props as Props
-const measurementId = props.measurementId
+interface Props { measurementId: string }
+const { measurementId } = Astro.props;
 ---
-<!-- Hidden element to store GA ID -->
-<div id="ga-config" data-measurement-id={measurementId} style="display:none;"></div>
 
 <script
   is:inline
@@ -13,13 +10,9 @@ const measurementId = props.measurementId
   src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}
 ></script>
 
-<script type="text/partytown" is:inline>
-  const el = document.getElementById('ga-config');
-  const GA_ID = el?.dataset.measurementId;
-
+<script is:inline type="text/partytown" define:vars={{ measurementId }}>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){ dataLayer.push(arguments); }
-
+  function gtag(){ window.dataLayer.push(arguments); }
   gtag('js', new Date());
-  gtag('config', GA_ID);
+  gtag('config', measurementId);
 </script>

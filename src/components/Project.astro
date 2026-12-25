@@ -2,8 +2,11 @@
 import Section from './Section.astro';
 import ProjectsGrid from './ProjectsGrid.astro';
 import { t } from '../utils/i18n.ts';
+import type { Project } from '../types/project.ts';
+
+const projects = t('projects.items') as Project[];
 ---
 
-<Section title={t('projects.title')}>
-  <ProjectsGrid projects={t('projects.items')} />
+<Section id="code" title={t('projects.title')}>
+  <ProjectsGrid projects={projects} />
 </Section>

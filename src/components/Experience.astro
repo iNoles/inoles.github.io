@@ -4,21 +4,22 @@ import Card from './Card.astro';
 import { t } from '../utils/i18n.ts';
 import type { Entry } from '../types/entry.ts';
 
-// Pull data from JSON via t()
 const sectionTitle = t('experiences.title');
 const experiences = t('experiences.history') as Entry[];
 ---
 
-<Section title={sectionTitle}>
-<div class="space-y-6">
-  {experiences.map((exp) => (
-    <Card
-      title={exp.title}
-      date={exp.date}
-      bullets={exp.bullets}
-      description={exp.description}
-      link={exp.link}
-  />
-  ))}
+<Section id="experience" title={sectionTitle}>
+  <div class="space-y-6">
+    {experiences.map((exp) => (
+      <Card
+        title={exp.title}
+        subtitle={exp.subtitle}
+        date={exp.date}
+        description={exp.description}
+        bullets={exp.bullets}
+        tags={exp.tags}
+        link={exp.link}
+      />
+    ))}
   </div>
 </Section>

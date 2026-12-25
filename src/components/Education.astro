@@ -2,26 +2,21 @@
 import Section from './Section.astro';
 import Card from './Card.astro';
 import { t } from '../utils/i18n.ts';
+import type { Education } from '../types/education.ts';
 
-// Pull section title and array from JSON
 const sectionTitle = t('educations.title');
-const sections = t('educations.history') as Array<{
-  name: string;
-  date: string;
-  description: string;
-  coursework: string[];
-}>;
+const sections = t('educations.history') as Education[];
 ---
 
-<Section title={sectionTitle}>
-<div class="space-y-6">
-  {sections.map((education) => (
-    <Card
-      title={education.name}
-      date={education.date}
-      description={education.description}
-      tags={education.coursework}
-  />
-  ))}
+<Section id="education" title={sectionTitle}>
+  <div class="space-y-6">
+    {sections.map((education) => (
+      <Card
+        title={education.name}
+        date={education.date}
+        description={education.description}
+        tags={education.coursework}
+      />
+    ))}
   </div>
 </Section>

@@ -7,7 +7,7 @@ import { t } from '../utils/i18n.ts';
 const author = 'Jonathan Steele';
 const siteUrl = 'https://inoles.github.io';
 const siteImage = `${siteUrl}/site-image.png`;
-const locale = 'en'; // swap for t('meta.locale') if multilingual
+const locale = 'en';
 const title = `${author} | ${t('meta.role')}`;
 const description = t('meta.description');
 const canonical = new URL(Astro.url.pathname, Astro.site ?? siteUrl).href;
@@ -21,8 +21,8 @@ const personSchema = {
   description,
   image: siteImage,
   sameAs: [
-    // add your real profile URLs
     'https://github.com/iNoles',
+    'https://www.linkedin.com/in/jonathan-steele-dev/',
   ],
 };
 ---
@@ -32,6 +32,7 @@ const personSchema = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -71,7 +72,16 @@ const personSchema = {
 
     <GoogleAnalytics measurementId="G-CVE0ZBT5L4" />
   </head>
-  <body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100 antialiased">
+  <body class="min-h-screen bg-white text-gray-900 antialiased dark:bg-gray-900 dark:text-gray-100">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50
+             focus:rounded-md focus:bg-white focus:px-3 focus:py-2 focus:text-sm
+             focus:font-semibold focus:text-gray-900 focus:shadow-md
+             dark:focus:bg-gray-800 dark:focus:text-gray-100"
+    >
+      Skip to content
+    </a>
     <slot />
   </body>
 </html>
