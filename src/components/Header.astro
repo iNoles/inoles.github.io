@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { t } from '../utils/i18n.ts';
 import profile from '../../public/images/profile.jpg';
 import Typewriter from 'astro-typewriter';
+import ThemeToggle from './ThemeToggle.astro';
 
 const socials = [
   { href: 'https://github.com/inoles', label: 'GitHub', icon: 'github' },
@@ -46,6 +47,10 @@ const icons: Record<string, string> = {
          transition-colors duration-300 md:flex md:items-center
          dark:border-gray-700 dark:bg-gray-800"
 >
+  <div class="absolute right-4 top-4">
+    <ThemeToggle />
+  </div>
+  
   <div class="flex-shrink-0">
     <Image
       src={profile}
