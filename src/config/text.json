@@ -220,7 +220,7 @@
         "description": "An offline‑first task manager with reliable Room persistence and clean state handling.",
         "tech": ["Kotlin", "Room", "Jetpack Compose", "Koin"],
         "repo": "https://github.com/iNoles/task-management-system",
-        "thumbnail": "https://github.com/iNoles/task-management-system/blob/main/images/personal.png"
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/task-management-system/refs/heads/main/images/personal.png"
       },
       {
         "title": "CoinCanvas",
@@ -245,7 +245,7 @@
           "CommunityToolkit.Mvvm"
         ],
         "repo": "https://github.com/iNoles/HackerNews",
-        "thumbnail": "https://private-user-images.githubusercontent.com/49764/267186893-9f4ebdcb-014b-4979-a244-f81c6903f89b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg1MTY1MDcsIm5iZiI6MTc5ODUxNjIwNywicGF0aCI6Ii80OTc2NC8yNjcxODY4OTMtOWY0ZWJkY2ItMDE0Yi00OTc5LWEyNDQtZjgxYzY5MDNmODliLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMjklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjI5VDAzNTAwN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVhMGY1MmJjNTE4NDlhZmU1NGYxYWZmYzRiZjI4MDEzMGU1MGFkZTdlNDAyYjI4OWVmZmQyMjFlY2I2ZWVlYzMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TTmZtAvnrFa9f_S_n4Yjoml_NaGuSaFW2uFExvGBfIM"
+        "thumbnail": "https://github.com/iNoles/HackerNews/assets/49764/9f4ebdcb-014b-4979-a244-f81c6903f89b"
       },
       {
         "title": "SpringTasker",
