@@ -213,7 +213,7 @@
         "description": "AI‑driven career guidance using a modular Compose architecture with fast, on‑device role‑fit analysis.",
         "tech": ["Kotlin", "Jetpack Compose", "Gemini API"],
         "repo": "https://github.com/iNoles/CareerFlow",
-        "thumbnail": "https://raw.githubusercontent.com/iNoles/CareerFlow/refs/heads/main/screenshots/main.png"
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/CareerFlow/refs/heads/main/images/inital.png"
       },
       {
         "title": "Task Management System",
