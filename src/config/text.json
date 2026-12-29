@@ -220,7 +220,7 @@
         "description": "An offline‑first task manager with reliable Room persistence and clean state handling.",
         "tech": ["Kotlin", "Room", "Jetpack Compose", "Koin"],
         "repo": "https://github.com/iNoles/task-management-system",
-        "thumbnail": "https://raw.githubusercontent.com/iNoles/task-management-system/refs/heads/main/screenshots/main.png"
+        "thumbnail": "https://github.com/iNoles/task-management-system/blob/main/images/personal.png"
       },
       {
         "title": "CoinCanvas",
@@ -233,7 +233,7 @@
           "Material 3 Expressive"
         ],
         "repo": "https://github.com/iNoles/CoinCanvas",
-        "thumbnail": "https://raw.githubusercontent.com/iNoles/CoinCanvas/refs/heads/main/screenshots/main.png"
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/CoinCanvas/main/images/desktop.png"
       },
       {
         "title": "HackerNews",
@@ -245,7 +245,7 @@
           "CommunityToolkit.Mvvm"
         ],
         "repo": "https://github.com/iNoles/HackerNews",
-        "thumbnail": "https://raw.githubusercontent.com/iNoles/HackerNews/refs/heads/main/screenshots/main.png"
+        "thumbnail": "https://private-user-images.githubusercontent.com/49764/267186893-9f4ebdcb-014b-4979-a244-f81c6903f89b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg1MTY1MDcsIm5iZiI6MTc5ODUxNjIwNywicGF0aCI6Ii80OTc2NC8yNjcxODY4OTMtOWY0ZWJkY2ItMDE0Yi00OTc5LWEyNDQtZjgxYzY5MDNmODliLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMjklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjI5VDAzNTAwN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVhMGY1MmJjNTE4NDlhZmU1NGYxYWZmYzRiZjI4MDEzMGU1MGFkZTdlNDAyYjI4OWVmZmQyMjFlY2I2ZWVlYzMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.TTmZtAvnrFa9f_S_n4Yjoml_NaGuSaFW2uFExvGBfIM"
       },
       {
         "title": "SpringTasker",
@@ -258,7 +258,7 @@
           "H2 Database"
         ],
         "repo": "https://github.com/iNoles/SpringTasker",
-        "thumbnail": "https://raw.githubusercontent.com/iNoles/SpringTasker/refs/heads/main/screenshots/main.png"
+        "thumbnail": ""
       },
       {
         "title": "ShopShowcase",
@@ -271,7 +271,7 @@
           "MVVM"
         ],
         "repo": "https://github.com/iNoles/ShopShowcase",
-        "thumbnail": "https://raw.githubusercontent.com/iNoles/ShopShowcase/refs/heads/main/screenshots/main.png"
+        "thumbnail": ""
       },
       {
         "title": "BookTracker",
@@ -287,7 +287,7 @@
           "xUnit"
         ],
         "repo": "https://github.com/iNoles/BookTracker",
-        "thumbnail": "https://raw.githubusercontent.com/iNoles/BookTracker/refs/heads/main/screenshots/main.png"
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/BookTracker/refs/heads/main/screenshots/main-grid.png"
       },
       {
         "title": "Lifeguard Times (Google Play)",
