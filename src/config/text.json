@@ -212,13 +212,15 @@
         "title": "CareerFlow",
         "description": "AI‑driven career guidance using a modular Compose architecture with fast, on‑device role‑fit analysis.",
         "tech": ["Kotlin", "Jetpack Compose", "Gemini API"],
-        "repo": "https://github.com/iNoles/CareerFlow"
+        "repo": "https://github.com/iNoles/CareerFlow",
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/CareerFlow/refs/heads/main/screenshots/main.png"
       },
       {
         "title": "Task Management System",
         "description": "An offline‑first task manager with reliable Room persistence and clean state handling.",
         "tech": ["Kotlin", "Room", "Jetpack Compose", "Koin"],
-        "repo": "https://github.com/iNoles/task-management-system"
+        "repo": "https://github.com/iNoles/task-management-system",
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/task-management-system/refs/heads/main/screenshots/main.png"
       },
       {
         "title": "CoinCanvas",
@@ -230,7 +232,8 @@
           "Ktor",
           "Material 3 Expressive"
         ],
-        "repo": "https://github.com/iNoles/CoinCanvas"
+        "repo": "https://github.com/iNoles/CoinCanvas",
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/CoinCanvas/refs/heads/main/screenshots/main.png"
       },
       {
         "title": "HackerNews",
@@ -241,7 +244,8 @@
           "Firebase Realtime Database",
           "CommunityToolkit.Mvvm"
         ],
-        "repo": "https://github.com/iNoles/HackerNews"
+        "repo": "https://github.com/iNoles/HackerNews",
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/HackerNews/refs/heads/main/screenshots/main.png"
       },
       {
         "title": "SpringTasker",
@@ -253,7 +257,8 @@
           "JWT",
           "H2 Database"
         ],
-        "repo": "https://github.com/iNoles/SpringTasker"
+        "repo": "https://github.com/iNoles/SpringTasker",
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/SpringTasker/refs/heads/main/screenshots/main.png"
       },
       {
         "title": "ShopShowcase",
@@ -265,7 +270,8 @@
           "Shopify Storefront API",
           "MVVM"
         ],
-        "repo": "https://github.com/iNoles/ShopShowcase"
+        "repo": "https://github.com/iNoles/ShopShowcase",
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/ShopShowcase/refs/heads/main/screenshots/main.png"
       },
       {
         "title": "BookTracker",
@@ -280,7 +286,8 @@
           "Tailwind CSS",
           "xUnit"
         ],
-        "repo": "https://github.com/iNoles/BookTracker"
+        "repo": "https://github.com/iNoles/BookTracker",
+        "thumbnail": "https://raw.githubusercontent.com/iNoles/BookTracker/refs/heads/main/screenshots/main.png"
       },
       {
         "title": "Lifeguard Times (Google Play)",

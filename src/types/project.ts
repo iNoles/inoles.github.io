@@ -3,5 +3,6 @@ export interface Project {
   description: string;
   tech?: string[];
   repo?: string;
+  thumbnail?: string;
   date?: string;
 }
