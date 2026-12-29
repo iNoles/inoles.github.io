@@ -6,9 +6,10 @@ import partytown from "@astrojs/partytown";
 export default defineConfig({
   site: "https://inoles.github.io",
   image: {
-    remotePatterns: [
-      { protocol: "https", hostname: "raw.githubusercontent.com" },
-    ],
+  remotePatterns: [
+    { protocol: "https", hostname: "raw.githubusercontent.com" },
+    { protocol: "https", hostname: "opengraph.githubassets.com" },
+  ],
   },
   vite: {
     plugins: [tailwindcss()],
