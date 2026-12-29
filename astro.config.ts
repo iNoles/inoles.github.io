@@ -4,6 +4,12 @@ import tailwindcss from "@tailwindcss/vite";
 import partytown from "@astrojs/partytown";
 
 export default defineConfig({
+  site: "https://inoles.github.io",
+  image: {
+    remotePatterns: [
+      { protocol: "https", hostname: "raw.githubusercontent.com" },
+    ],
+  },
   vite: {
     plugins: [tailwindcss()],
   },
