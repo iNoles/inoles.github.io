@@ -293,7 +293,8 @@
         "title": "Lifeguard Times (Google Play)",
         "description": "A Jetpack Compose app that surfaces trending lifeguard stories with an offline‑ready reading experience and a simple way to share your own.",
         "tech": ["Kotlin", "Jetpack Compose", "Room", "Firebase"],
-        "repo": "https://play.google.com/store/apps/details?id=com.elifeguard.lifeguardtimes"
+        "repo": "https://play.google.com/store/apps/details?id=com.elifeguard.lifeguardtimes",
+        "thumbnail": "https://play-lh.googleusercontent.com/o_hcfHj0yx-pKLcAZTk9M8HN6q0W59A1onKVZCAqo2MNZ9-pjFkhmdATE0YsntLknyrshilgYwKUFOqvbc1DBME=w5120-h2880"
       }
     ]
   },
