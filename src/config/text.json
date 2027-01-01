@@ -185,7 +185,7 @@
         "url": "https://inoles.github.io/livepulse-dashboard/",
         "repo": "https://github.com/iNoles/livepulse-dashboard",
         "thumbnail": "https://raw.githubusercontent.com/iNoles/livepulse-dashboard/refs/heads/main/cypto.png",
-        "tech": ["React", "Vue", "JavaScript", "Tailwind CSS", "Chart.js"]
+        "tech": ["React", "JavaScript", "Tailwind CSS", "Chart.js"]
       },
       {
         "title": "Movie Discovery App",
